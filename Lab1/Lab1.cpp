@@ -1,6 +1,5 @@
 ﻿#include <iostream>
 #include <cmath>
-#include <limits>
 #include <iomanip>
 using namespace std;
 
@@ -17,20 +16,18 @@ double f(double x) {
 }
 
 int main() {
-    cout << "The author of this program is Yuliia Akimova.\n\n";
-    cout << "This program calculates the value of the expression\n";
-    cout << "sin(24/53) + (4*E)/(63*PI) * (7/((x+3)*(x-13))) - 14*cos(x+10) + sqrt(x-5) by given x. Variant X.\n\n";
-
+    cout << "The author of this program is Yuliia Akimova from K-14\n";
+    cout << "This program calculates the value of the expression by given x. Variant 50.\n\n";
     cout << "Enter x (x >= 5 and x != 13): ";
     double x;
     cin >> x;
 
-    if (cin.fail() && x < 5 && x == 13) {
+    if (cin.fail()) {
         cout << "\nwrong input\n";
         return 0;
     }
 
-    cout << "\ndo calculations ... ";
+    cout << "\n***** do calculations ... ";
 
     bool ok = true;
     double result = 0.0;
